@@ -666,9 +666,9 @@ class _HomePageState extends State<HomePage> {
               );
             },
             itemBuilder: (context) => const [
-              PopupMenuEntry(value: '设置', child: Text('设置')),
-              PopupMenuEntry(value: '关于', child: Text('关于')),
-              PopupMenuEntry(value: '退出', child: Text('退出')),
+              PopupMenuItem<String>(value: '设置', child: Text('设置')),
+              PopupMenuItem<String>(value: '关于', child: Text('关于')),
+              PopupMenuItem<String>(value: '退出', child: Text('退出')),
             ],
           ),
         ],

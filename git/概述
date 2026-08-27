@@ -13,3 +13,5 @@ git status 可以查看当前文件状态。整个流程就是初始化仓库、
 、查看记录，是 Git 最基础也最常用的操作顺序。
 master主分支
 改完代码后，先 git add 文件名 或 git add . 把改动放进暂存区，再 git commit -m "一句话说明改了什么（）注释" 正式存档。想备份到远程就再 git push。每次完成一个小功能或修完一个 bug 就提交一次，别攒太多。备份到远程可以防止设备损坏代码丢失，换设备接着写，团队协作，展示等
+git remote add origin https://github.com/你的用户名/仓库名.git
+git remote -v    检查是否配置远程仓库成功

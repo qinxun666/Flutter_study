@@ -29,7 +29,7 @@ class MyApp extends StatelessWidget {
 // 3. 抽屉组件（左右复用）—— 原有代码，完整保留
 // ============================================================
 enum DrawerType { left, right }
-
+//enum：枚举，此处表示分别定义两个DrawerType
 class AppDrawer extends StatelessWidget {
   final DrawerType drawerType;
   const AppDrawer({super.key, required this.drawerType});

@@ -39,7 +39,9 @@ class AppDrawer extends StatelessWidget {
     final isLeft = drawerType == DrawerType.left;
     return Drawer(
       child: ListView(
+        //滚动列表
         padding: EdgeInsets.zero,
+        //内边距
         children: [
           DrawerHeader(
             decoration: BoxDecoration(
